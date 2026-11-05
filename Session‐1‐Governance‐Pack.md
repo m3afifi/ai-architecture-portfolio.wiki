@@ -1,4 +1,4 @@
-![alt](https://github.com/user-attachments/assets/b3d6d000-608a-43e7-93d8-89f26132ad7e)
+![Marketing AI Architecture](https://github.com/user-attachments/assets/b3d6d000-608a-43e7-93d8-89f26132ad7e)
 
 # Architecture Governance Pack: Marketing Automation with AI & Agents
 
