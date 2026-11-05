@@ -1,10 +1,9 @@
-![alt](https://github.com/user-attachments/assets/b9ed7f5e-f2fa-4c13-8b50-1e02cf326f8f)
 # Use-Case Flow View: Returning User Homepage Recommendations
 
 **Use Case:** Personalized Homepage Recommendations ("Deals For You" — Noon/Amazon Style)  
 **Target SLA:** P95 Latency under 500 ms at 1,000 RPS | **Availability:** 99.99%
 
-![Homepage Personalization Sequence Diagram](PASTE_YOUR_GITHUB_IMAGE_URL_HERE)
+![Homepage Personalization Sequence Diagram](https://github.com/user-attachments/assets/b9ed7f5e-f2fa-4c13-8b50-1e02cf326f8f)
 
 ---
 
