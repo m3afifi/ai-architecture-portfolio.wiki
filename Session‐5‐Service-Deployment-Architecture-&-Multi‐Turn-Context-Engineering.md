@@ -7,8 +7,7 @@
 
 ## 1. Service Deployment View (Summary)
 
-
-![Session 5 Service Deployment Architecture](<img width="1635" height="973" alt="05_ai-architect_session05 drawio" src="https://github.com/user-attachments/assets/c8fe1cee-70ed-459f-9f5c-79f6c659a650" />)
+![Session 5 Service Deployment Architecture](https://github.com/user-attachments/assets/c8fe1cee-70ed-459f-9f5c-79f6c659a650)
 
 All services, data stores, and LLM endpoints run inside a **KSA In-Country Private VPC** (isolated private subnets; only the Edge/Backend layer accepts authenticated corporate/HTTPS ingress):
 
