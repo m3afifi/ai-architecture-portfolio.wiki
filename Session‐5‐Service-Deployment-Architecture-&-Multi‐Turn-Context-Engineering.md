@@ -3,9 +3,8 @@
 > **Baseline:** Evolved directly from the **Session 4 Mini Project** (*Use Case #4: Internal Operations Assistant with Read-Only Tools*), keeping identical component names across logical and deployment views.
 
 ---
-![alt](u
+
 <img width="1635" height="973" alt="05_ai-architect_session05 drawio" src="https://github.com/user-attachments/assets/c8fe1cee-70ed-459f-9f5c-79f6c659a650" />
-rl)
 
 ## 1. Service Deployment View (Summary)
 
